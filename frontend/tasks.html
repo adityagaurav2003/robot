@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ORo Telemetry Dashboard</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"
+          integrity="sha384-MVeC2g-TnM7S7voPNvrK/4imlB1cVFXW7mBSiz8OZNnxjF3t5Q8+XELXlK+4aH+V"
+          crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header><h1>ORo Telemetry Dashboard</h1></header>
+
+  <section id="controls">
+    <label for="deviceSelect">Device:</label>
+    <select id="deviceSelect"><option>loading…</option></select>
+
+    <div id="wsBanner" class="hidden">WebSocket disconnected&nbsp;🔌</div>
+  </section>
+
+  <section id="summary"></section>
+  <section id="charts"></section>
+
+  <script src="app.js"></script>
+</body>
+</html>

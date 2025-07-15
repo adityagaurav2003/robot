@@ -1,0 +1,87 @@
+:root {
+  --bg: #0e0e0e;
+  --fg: #e9e9e9;
+  --accent: #20c997;
+  --disconnected: #ff5757;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 0.5rem 1rem;
+  background: #202020;
+}
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.5rem 1rem;
+}
+
+#deviceSelect { padding: 0.3rem 0.5rem; }
+
+#wsBanner {
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  background: var(--disconnected);
+  font-size: 0.8rem;
+  color: #fff;
+}
+.hidden { display: none; }
+
+#summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  width: 160px;
+  border-radius: 6px;
+  background: #181818;
+  padding: 0.9rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.card h3 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 1rem;
+  color: var(--accent);
+}
+
+.card span {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+#charts {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+@media (min-width: 700px) {
+  #charts { grid-template-columns: repeat(2, 1fr); }
+}
+
+canvas {
+  background: #111;
+  border-radius: 6px;
+}
+
+@media (max-width: 560px) {
+  #summary { gap: 0.5rem; justify-content: center; }
+  .card   { width: 140px; }
+}
